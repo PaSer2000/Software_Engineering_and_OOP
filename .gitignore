@@ -1,0 +1,6 @@
+.metadata/
+.plugins/
+bin/
+*.class
+.DS_Store
+Thumbs.db
